@@ -1,6 +1,6 @@
 # iptv
 
-cctv ipv6: https://iptv.icehoney.me/cctv.m3u
+cctv (ipv4): https://iptv.icehoney.me/cctv.m3u
 
 ```
 https://iptv.icehoney.me/cctv.m3u
