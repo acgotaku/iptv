@@ -20,6 +20,4 @@ https://iptv.icehoney.me/jp.m3u
 
 [fanmingming/live](https://github.com/fanmingming/live)
 
-[luongz/iptv-jp](https://github.com/luongz/iptv-jp)
-
 [IPTV for JAPAN](https://github.com/take2560/takelab)
